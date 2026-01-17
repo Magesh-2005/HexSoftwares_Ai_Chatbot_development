@@ -1,0 +1,131 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hello",
+        "Hi, I need help",
+        "Good morning",
+        "Is anyone available to help me?",
+        "Can you assist me?",
+        "Hi",
+        "How are you",
+        "Whats up",
+        "Greetings"
+      ],
+      "responses": [
+        "Hello! How can I assist you today?",
+        "Hi there! I'm here to help.",
+        "Good day! What can I do for you?"
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "cya",
+        "See you later",
+        "Goodbye",
+        "I am Leaving",
+        "Have a Good day",
+        "bye",
+        "cao",
+        "see ya"
+      ],
+      "responses": [
+        "Sad to see you go :(",
+        "Talk to you later",
+        "Goodbye!"
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thank you for your help",
+        "Thanks",
+        "Thank you",
+        "That's helpful",
+        "Thanks a lot!"
+      ],
+      "responses": [
+        "You're welcome! Happy to help.",
+        "Any time!",
+        "My pleasure."
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "account_login",
+      "patterns": [
+        "I forgot my password",
+        "I can’t log in to my account",
+        "How do I reset my password?",
+        "My account is locked",
+        "How do I update my profile details?"
+      ],
+      "responses": [
+        "To reset your password or unlock your account, please visit the login page and click 'Forgot Password'.",
+        "You can update your profile details in the Account Settings section after logging in."
+      ]
+    },
+    {
+      "tag": "orders_delivery",
+      "patterns": [
+        "Where is my order?",
+        "How can I track my order?",
+        "My order is delayed",
+        "When will my order be delivered?",
+        "I received the wrong product"
+      ],
+      "responses": [
+        "You can track your order status in the 'My Orders' section.",
+        "Delivery times depend on your location. Please check the tracking link sent to your email.",
+        "If you received the wrong product, please request a return immediately from your dashboard."
+      ]
+    },
+    {
+      "tag": "payments_billing",
+      "patterns": [
+        "Payment failed but money was deducted",
+        "What payment methods do you accept?",
+        "Can I pay using UPI or credit card?",
+        "I was charged twice for my order",
+        "How do I download my invoice?"
+      ],
+      "responses": [
+        "We accept UPI, Credit Cards, and Debit Cards.",
+        "If money was deducted for a failed transaction, it is usually refunded automatically within 5-7 business days.",
+        "You can download your invoice from the 'Order History' section."
+      ]
+    },
+    {
+      "tag": "returns_refunds",
+      "patterns": [
+        "How do I return a product?",
+        "I want a refund",
+        "When will I get my refund?",
+        "What is your return policy?",
+        "My refund is still pending"
+      ],
+      "responses": [
+        "You can initiate a return from the 'My Orders' page within 7 days of delivery.",
+        "Refunds are processed within 5-7 business days after we receive the returned item.",
+        "To check your refund status, please visit the 'Returns' section in your account."
+      ]
+    },
+    {
+      "tag": "support_feedback",
+      "patterns": [
+        "I want to speak to a customer support agent",
+        "How can I raise a complaint?",
+        "The product is damaged",
+        "I am not satisfied with the service"
+      ],
+      "responses": [
+        "I'm sorry to hear that. Please email us at support@example.com or call our hotline for immediate assistance.",
+        "If you received a damaged product, please upload a photo in the 'Returns' section for a quick resolution."
+      ]
+    }
+  ]
+}
